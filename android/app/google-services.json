@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750488957277",
+    "project_id": "yones-4daf5",
+    "storage_bucket": "yones-4daf5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750488957277:android:f5992987c02fa83c35b8b4",
+        "android_client_info": {
+          "package_name": "com.example.yones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyCS7THYk0yJAWnMiTjlJj8NaOukOo8aA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
